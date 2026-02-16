@@ -640,7 +640,7 @@ def newuser_screen():
                      messagebox.showwarning("New user","Invalid mob")
                      return
 
-              match=re.fullmatch("[1-9]{12}",adhar)
+              match=re.fullmatch("[0-9]{12}",adhar)
               if match==None:
                      messagebox.showwarning("New user","Invalid adhar")
                      return
@@ -820,6 +820,7 @@ footer=Label(root,text="Developed by:Ak  \n📞 9999999999",
 footer.pack(side="bottom")
 
 main_screen()
+
 
 
 
